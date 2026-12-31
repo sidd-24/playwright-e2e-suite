@@ -25,11 +25,13 @@ jobs:
           playwright install --with-deps chromium
 
       - name: Run tests
-        run: pytest tests/ --html=report.html --self-contained-html -v
+        run: pytest tests/ --html=report.html --self-contained-html --tracing retain-on-failure -v
 
       - name: Upload test report
         uses: actions/upload-artifact@v4
         if: always()
         with:
           name: test-report
-          path: report.html
+          path: |
+            report.html
+            test-results/
