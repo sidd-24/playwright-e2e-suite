@@ -4,6 +4,10 @@
 
 A Python-based end-to-end test suite for the Playwright TodoMVC demo application. It uses Playwright, pytest, and the pytest-playwright plugin to verify common user workflows in a real browser.
 
+![The TodoMVC demo app with three todos, one of them completed](docs/app-under-test.png)
+
+*The public demo app that the tests check.*
+
 ## What is tested
 
 16 tests cover these behaviours:
